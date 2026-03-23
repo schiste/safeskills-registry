@@ -1,0 +1,30 @@
+class Aescut < Formula
+  desc "Installer for the Aescut MCP registry and policy bundle"
+  homepage "https://github.com/schiste/aescut-registry"
+  url "{{INSTALL_URL}}"
+  sha256 "{{INSTALL_SHA256}}"
+  license "MIT"
+
+  depends_on "node"
+
+  resource "aescut-mcp-registry" do
+    url "{{REGISTRY_URL}}"
+    sha256 "{{REGISTRY_SHA256}}"
+  end
+
+  def install
+    system "npm", "install", *std_npm_args
+
+    resource("aescut-mcp-registry").stage do
+      system "npm", "install", *std_npm_args(libexec/"registry")
+    end
+
+    bin.install_symlink libexec/"bin/aescut-install"
+    bin.install_symlink libexec/"registry/bin/aescut-mcp-registry"
+  end
+
+  test do
+    output = shell_output("#{bin}/aescut-install --dry-run --print --launcher system-bin")
+    assert_match "aescut-registry", output
+  end
+end

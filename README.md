@@ -38,3 +38,15 @@ Each criterion is scored 1–5, and a weighted average determines the overall ri
 ## License
 
 This registry is open source under the [MIT License](LICENSE).
+
+## MCP And Installer Packages
+
+This public repository also contains the distributable Aescut packages:
+
+- `packages/mcp-registry` — publishable MCP server package (`@aescut/mcp-registry`)
+- `packages/install` — agent-agnostic installer package (`@aescut/install`)
+- `skills/aescut-guard` — reusable guard policy for agents
+- `workers/mcp-registry` — Cloudflare-hosted HTTP transport for the registry MCP
+- `infra/scripts/generate-homebrew-formula.mjs` — release-time Homebrew formula generator
+
+Install paths supported by the installer include `npx`, `pnpm dlx`, `yarn dlx`, `bunx`, `volta run npx`, and Homebrew.

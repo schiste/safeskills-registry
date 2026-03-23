@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+packages/*/dist/
+packages/*/*.tsbuildinfo
+Formula/aescut.rb

@@ -1,0 +1,16 @@
+{
+  "name": "aescut-registry-public",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Public Aescut registry plus distributable MCP, installer, and worker packages",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "type-check": "pnpm -r type-check"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@aescut/install",
+  "version": "0.1.0",
+  "private": false,
+  "description": "One-command installer for the Aescut MCP registry and guard policy bundle",
+  "type": "module",
+  "bin": {
+    "aescut-install": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "assets"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "type-check": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
