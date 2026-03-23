@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.{{MANIFEST_VERSION}}.schema.json
+
+PackageIdentifier: {{PACKAGE_IDENTIFIER}}
+PackageVersion: {{PACKAGE_VERSION}}
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: {{RELATIVE_FILE_PATH}}
+    PortableCommandAlias: aescut-install
+Installers:
+  - Architecture: x64
+    InstallerUrl: {{INSTALLER_URL}}
+    InstallerSha256: {{INSTALLER_SHA256}}
+ManifestType: installer
+ManifestVersion: {{MANIFEST_VERSION}}

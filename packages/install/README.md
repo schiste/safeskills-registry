@@ -31,6 +31,14 @@ brew install aescut/tap/aescut
 aescut-install --launcher system-bin
 ```
 
+Winget:
+
+```powershell
+winget install --id Aescut.AescutInstaller -e
+```
+
+The Winget manifest is generated at release time from a Windows ZIP that contains `aescut-install.exe`. See [../../Winget/README.md](../../Winget/README.md).
+
 The Homebrew formula is generated from the published npm tarballs for both `@aescut/install` and `@aescut/mcp-registry` using [infra/scripts/generate-homebrew-formula.mjs](../../infra/scripts/generate-homebrew-formula.mjs).
 
 Useful flags:
