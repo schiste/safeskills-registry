@@ -1,12 +1,23 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "aescut-registry-mcp",
+  "name": "aescut-registry-mcp-staging",
   "main": "src/index.ts",
   "compatibility_date": "2026-03-19",
-  "compatibility_flags": ["nodejs_compat"]
-  // Vars / secrets:
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  },
+  "env": {
+    "staging": {
+      "name": "aescut-registry-mcp-staging"
+    },
+    "production": {
+      "name": "aescut-registry-mcp"
+    }
+  }
+  // Vars / secrets per environment:
   //   CMS_URL or SAFE_SKILLS_CMS_URL          - Payload base URL to query
   //   CMS_API_KEY or SAFE_SKILLS_CMS_API_KEY  - optional API key for private CMS access
-  //   MCP_AUTH_TOKEN                          - optional bearer token required by the worker
+  //   MCP_AUTH_TOKEN                          - bearer token required by the worker in production
   //   ALLOWED_ORIGINS                         - comma-separated allowed browser origins
 }

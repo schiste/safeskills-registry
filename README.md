@@ -39,6 +39,15 @@ Each criterion is scored 1–5, and a weighted average determines the overall ri
 
 This registry is open source under the [MIT License](LICENSE).
 
+## Deployment
+
+Branch strategy:
+
+- `main` is the staging branch
+- `production` is the production branch
+
+See [docs/deployment.md](docs/deployment.md) for the Cloudflare deployment flow, required secrets, and promotion process.
+
 ## MCP And Installer Packages
 
 This public repository also contains the distributable Aescut packages:
