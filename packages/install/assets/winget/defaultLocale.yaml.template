@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.{{MANIFEST_VERSION}}.schema.json
+
+PackageIdentifier: {{PACKAGE_IDENTIFIER}}
+PackageVersion: {{PACKAGE_VERSION}}
+PackageLocale: en-US
+Publisher: Aescut
+PublisherUrl: https://github.com/schiste/safeskills-registry
+PublisherSupportUrl: https://github.com/schiste/safeskills-registry/issues
+Author: Aescut
+PackageName: Aescut Installer
+PackageUrl: https://github.com/schiste/safeskills-registry
+License: MIT
+LicenseUrl: https://github.com/schiste/safeskills-registry/blob/main/LICENSE
+ShortDescription: Install the Aescut registry MCP server and guard bundle for AI agents.
+Moniker: aescut
+Tags:
+  - mcp
+  - ai
+  - security
+  - installer
+ManifestType: defaultLocale
+ManifestVersion: {{MANIFEST_VERSION}}

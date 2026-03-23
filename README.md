@@ -57,5 +57,7 @@ This public repository also contains the distributable Aescut packages:
 - `skills/aescut-guard` — reusable guard policy for agents
 - `workers/mcp-registry` — Cloudflare-hosted HTTP transport for the registry MCP
 - `infra/scripts/generate-homebrew-formula.mjs` — release-time Homebrew formula generator
+- `infra/scripts/generate-winget-manifests.mjs` — release-time Winget manifest generator
+- `Winget/README.md` — Winget packaging notes and generator usage
 
-Install paths supported by the installer include `npx`, `pnpm dlx`, `yarn dlx`, `bunx`, `volta run npx`, and Homebrew.
+Install paths supported by the installer include `npx`, `pnpm dlx`, `yarn dlx`, `bunx`, `volta run npx`, Homebrew, and a generated Winget manifest flow. See docs/releasing.md for the full release process.
