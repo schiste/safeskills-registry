@@ -11,7 +11,12 @@
     "aescut-mcp-registry": "./dist/index.js"
   },
   "files": [
-    "dist",
+    "dist/core.d.ts",
+    "dist/core.d.ts.map",
+    "dist/core.js",
+    "dist/index.d.ts",
+    "dist/index.d.ts.map",
+    "dist/index.js",
     "README.md"
   ],
   "publishConfig": {

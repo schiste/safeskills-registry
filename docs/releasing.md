@@ -61,7 +61,6 @@ Generate manifests with:
 ```bash
 node infra/scripts/generate-winget-manifests.mjs \
   --package-version 0.1.0 \
-  --installer-url https://github.com/schiste/safeskills-registry/releases/download/v0.1.0/aescut-install-windows-x64.zip \
   --installer-sha256 <installer-sha256>
 ```
 

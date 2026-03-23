@@ -1,6 +1,6 @@
 class Aescut < Formula
   desc "Installer for the Aescut MCP registry and policy bundle"
-  homepage "https://github.com/schiste/aescut-registry"
+  homepage "{{REPOSITORY_URL}}"
   url "{{INSTALL_URL}}"
   sha256 "{{INSTALL_SHA256}}"
   license "MIT"
