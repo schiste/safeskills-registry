@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(scriptDir, '../..');
+const metadataPath = path.join(repoRoot, 'infra', 'release-metadata.json');
 const templatePath = path.join(repoRoot, 'packages', 'install', 'assets', 'homebrew', 'aescut.rb.template');
 const outputPath = path.join(repoRoot, 'Formula', 'aescut.rb');
 
@@ -29,8 +30,10 @@ if (!installUrl || !installSha256 || !registryUrl || !registrySha256) {
   usage();
 }
 
+const metadata = JSON.parse(await readFile(metadataPath, 'utf8'));
 const template = await readFile(templatePath, 'utf8');
 const rendered = template
+  .replace('{{REPOSITORY_URL}}', metadata.repositoryUrl)
   .replace('{{INSTALL_URL}}', installUrl)
   .replace('{{INSTALL_SHA256}}', installSha256)
   .replace('{{REGISTRY_URL}}', registryUrl)

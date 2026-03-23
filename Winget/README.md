@@ -18,7 +18,6 @@ Generate manifests with:
 ```bash
 node infra/scripts/generate-winget-manifests.mjs \
   --package-version 0.1.0 \
-  --installer-url https://github.com/schiste/safeskills-registry/releases/download/v0.1.0/aescut-install-windows-x64.zip \
   --installer-sha256 <installer-sha256>
 ```
 
@@ -27,5 +26,7 @@ That command writes a version directory under `Winget/manifests/` with:
 - `<PackageIdentifier>.yaml`
 - `<PackageIdentifier>.locale.en-US.yaml`
 - `<PackageIdentifier>.installer.yaml`
+
+By default, the generator derives the Windows asset URL from [../infra/release-metadata.json](../infra/release-metadata.json) and the package version. Override it with `--installer-url` if your release asset location differs.
 
 If the Windows package layout changes, set `--relative-file-path` to the executable path inside the ZIP.

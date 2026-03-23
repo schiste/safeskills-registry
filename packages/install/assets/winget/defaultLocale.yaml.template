@@ -4,13 +4,13 @@ PackageIdentifier: {{PACKAGE_IDENTIFIER}}
 PackageVersion: {{PACKAGE_VERSION}}
 PackageLocale: en-US
 Publisher: Aescut
-PublisherUrl: https://github.com/schiste/safeskills-registry
-PublisherSupportUrl: https://github.com/schiste/safeskills-registry/issues
+PublisherUrl: {{REPOSITORY_URL}}
+PublisherSupportUrl: {{ISSUES_URL}}
 Author: Aescut
 PackageName: Aescut Installer
-PackageUrl: https://github.com/schiste/safeskills-registry
+PackageUrl: {{REPOSITORY_URL}}
 License: MIT
-LicenseUrl: https://github.com/schiste/safeskills-registry/blob/main/LICENSE
+LicenseUrl: {{LICENSE_URL}}
 ShortDescription: Install the Aescut registry MCP server and guard bundle for AI agents.
 Moniker: aescut
 Tags:
