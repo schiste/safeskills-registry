@@ -55,6 +55,12 @@ Recommended production posture:
 - point production at a production CMS, not staging
 - use a distinct CMS API key per environment
 
+## Repository Hardening
+
+- CODEOWNERS requires review by the repository owner for the deployment-critical paths.
+- `Validate` runs on PRs and on pushes to `main` and `production`.
+- `Deploy MCP Worker` is concurrency-protected and environment-gated.
+
 ## Suggested Promotion Flow
 
 1. Merge changes into `main`.

@@ -1,0 +1,6 @@
+* @schiste
+
+.github/workflows/* @schiste
+workers/mcp-registry/* @schiste
+packages/mcp-registry/* @schiste
+packages/install/* @schiste
